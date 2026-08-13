@@ -1,0 +1,14 @@
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\bin\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.deps.json
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\bin\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.runtimeconfig.json
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\bin\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.dll
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\bin\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.pdb
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.csproj.AssemblyReference.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.AssemblyInfoInputs.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.AssemblyInfo.cs
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.csproj.CoreCompileInputs.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.dll
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\refint\ATM-WebApi-Intranet.BD_LIS.dll
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.pdb
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ATM-WebApi-Intranet.BD_LIS.genruntimeconfig.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Release\net10.0\ref\ATM-WebApi-Intranet.BD_LIS.dll

@@ -1,0 +1,1095 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "ATM-WebApi-Intranet",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Acceso/login": {
+      "post": {
+        "tags": [
+          "Acceso"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Catalogos/posiciones-fallas": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Catalogos/opciones-fallas": {
+      "get": {
+        "tags": [
+          "Catalogos"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Dashboard/UnidadesPorFechas": {
+      "get": {
+        "tags": [
+          "Dashboard"
+        ],
+        "parameters": [
+          {
+            "name": "fechaInicio",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fechaFin",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Dashboard/detallePorTipoUnidad": {
+      "get": {
+        "tags": [
+          "Dashboard"
+        ],
+        "parameters": [
+          {
+            "name": "opcion",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "fechaInicio",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "fechaFin",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Dashboard/fotosPorInspeccion": {
+      "get": {
+        "tags": [
+          "Dashboard"
+        ],
+        "parameters": [
+          {
+            "name": "idInspeccion",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/FallasUnidades/CatalogosFallas": {
+      "get": {
+        "tags": [
+          "FallasUnidades"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/FallasUnidades/GuardarIngreso": {
+      "post": {
+        "tags": [
+          "FallasUnidades"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GuardarIngresoRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GuardarIngresoRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GuardarIngresoRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/InspeccionPerimetral/InsertarInspeccion": {
+      "post": {
+        "tags": [
+          "InspeccionPerimetral"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InspeccionRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InspeccionRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/InspeccionRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/InspeccionPerimetral/ValidarInspeccionPendienteFallasReporte/{unidad}": {
+      "get": {
+        "tags": [
+          "InspeccionPerimetral"
+        ],
+        "parameters": [
+          {
+            "name": "unidad",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Mantenimiento/InsertarRegistroActualizacion": {
+      "post": {
+        "tags": [
+          "Mantenimiento"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistroCreateDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistroCreateDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RegistroCreateDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Mantenimiento/GetRegistro/{id}": {
+      "get": {
+        "tags": [
+          "Mantenimiento"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Mantenimiento/MovimientosHistoricosPorUnidad/{unidad}": {
+      "get": {
+        "tags": [
+          "Mantenimiento"
+        ],
+        "parameters": [
+          {
+            "name": "unidad",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pagina",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "tamanio",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 3
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Mantenimiento/ActualizarRegistro": {
+      "put": {
+        "tags": [
+          "Mantenimiento"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActualizarRegistroDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActualizarRegistroDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ActualizarRegistroDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MovimientoMantenimiento/Detalle/{idMovimiento}": {
+      "get": {
+        "tags": [
+          "MovimientoMantenimiento"
+        ],
+        "parameters": [
+          {
+            "name": "idMovimiento",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MovimientoMantenimiento/Procesar": {
+      "post": {
+        "tags": [
+          "MovimientoMantenimiento"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MantenimientoRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MantenimientoRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/MantenimientoRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MovimientoMantenimiento/Historial/{idMovimiento}": {
+      "get": {
+        "tags": [
+          "MovimientoMantenimiento"
+        ],
+        "parameters": [
+          {
+            "name": "idMovimiento",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MovimientoMantenimiento/Opciones": {
+      "get": {
+        "tags": [
+          "MovimientoMantenimiento"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MovimientoTrafico/Detalle/{idMovimiento}": {
+      "get": {
+        "tags": [
+          "MovimientoTrafico"
+        ],
+        "parameters": [
+          {
+            "name": "idMovimiento",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MovimientoTrafico/Validar": {
+      "post": {
+        "tags": [
+          "MovimientoTrafico"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ValidacionTraficoRequestDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ValidacionTraficoRequestDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ValidacionTraficoRequestDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MovimientoTrafico/Historial/{idMovimiento}": {
+      "get": {
+        "tags": [
+          "MovimientoTrafico"
+        ],
+        "parameters": [
+          {
+            "name": "idMovimiento",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/OpcionesMtto/principales": {
+      "get": {
+        "tags": [
+          "OpcionesMtto"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/OpcionesMtto/secundarias": {
+      "get": {
+        "tags": [
+          "OpcionesMtto"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/OpcionesMtto/terciarias": {
+      "get": {
+        "tags": [
+          "OpcionesMtto"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Prueba/bd241": {
+      "get": {
+        "tags": [
+          "Prueba"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Prueba/bdlis": {
+      "get": {
+        "tags": [
+          "Prueba"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Prueba/combinado": {
+      "get": {
+        "tags": [
+          "Prueba"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Trafico/listadoOperadores": {
+      "get": {
+        "tags": [
+          "Trafico"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Trafico/ultimoViajeUnidad": {
+      "get": {
+        "tags": [
+          "Trafico"
+        ],
+        "parameters": [
+          {
+            "name": "idUnidad",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Unidades/listado": {
+      "get": {
+        "tags": [
+          "Unidades"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Unidades/conteo-unidades": {
+      "get": {
+        "tags": [
+          "Unidades"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/WeatherForecast": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "GetWeatherForecast",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ActualizarRegistroDto": {
+        "type": "object",
+        "properties": {
+          "idRegistro": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "odm": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "imagenBase64": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "FallaEvidenciaDTO": {
+        "type": "object",
+        "properties": {
+          "economicoUnidad": {
+            "type": "string",
+            "nullable": true
+          },
+          "idComponente": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idFalla": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "comentarios": {
+            "type": "string",
+            "nullable": true
+          },
+          "fotoBase64": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GuardarIngresoRequestDTO": {
+        "type": "object",
+        "properties": {
+          "esManual": {
+            "type": "boolean"
+          },
+          "ruta": {
+            "type": "string",
+            "nullable": true
+          },
+          "cliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "producto": {
+            "type": "string",
+            "nullable": true
+          },
+          "operador": {
+            "type": "string",
+            "nullable": true
+          },
+          "idEstatusViaje": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "descripcionEstatus": {
+            "type": "string",
+            "nullable": true
+          },
+          "fechaEstatus": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "idPersonalRegistro": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombrePersonalRegistro": {
+            "type": "string",
+            "nullable": true
+          },
+          "idTractor": {
+            "type": "string",
+            "nullable": true
+          },
+          "idTanque1": {
+            "type": "string",
+            "nullable": true
+          },
+          "idDolly": {
+            "type": "string",
+            "nullable": true
+          },
+          "idTanque2": {
+            "type": "string",
+            "nullable": true
+          },
+          "fallas": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FallaEvidenciaDTO"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "InspeccionDetallesFallaRequestDto": {
+        "type": "object",
+        "properties": {
+          "idDetalleFalla": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idInspeccion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tipoFalla": {
+            "type": "string",
+            "nullable": true
+          },
+          "ubicacionParte": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "InspeccionRequestDto": {
+        "type": "object",
+        "properties": {
+          "idInspeccion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "unidad": {
+            "type": "string",
+            "nullable": true
+          },
+          "numeroResponsable": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "fotoFrontal": {
+            "type": "string",
+            "nullable": true
+          },
+          "fotoLateralDerecha": {
+            "type": "string",
+            "nullable": true
+          },
+          "fotoLateralIzquierda": {
+            "type": "string",
+            "nullable": true
+          },
+          "fotoTrasera": {
+            "type": "string",
+            "nullable": true
+          },
+          "comentarioGeneral": {
+            "type": "string",
+            "nullable": true
+          },
+          "fechaRegistro": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "finalizado": {
+            "type": "boolean"
+          },
+          "inspeccionDetallesFallas": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/InspeccionDetallesFallaRequestDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginRequestDto": {
+        "type": "object",
+        "properties": {
+          "usuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "MantenimientoRequestDTO": {
+        "type": "object",
+        "properties": {
+          "idMovimiento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idOpcionMantenimiento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "comentario": {
+            "type": "string",
+            "nullable": true
+          },
+          "costoPieza": {
+            "type": "number",
+            "format": "double"
+          },
+          "atribuibleOperacion": {
+            "type": "boolean"
+          },
+          "costoTotal": {
+            "type": "number",
+            "format": "double"
+          },
+          "idPersonalMantenimiento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombrePersonalMantenimiento": {
+            "type": "string",
+            "nullable": true
+          },
+          "evidenciaBase64": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RegistroCreateDTO": {
+        "type": "object",
+        "properties": {
+          "idOpcionPrincipal": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idOpcionSecundaria": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idOpcionTerciaria": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "unidad": {
+            "type": "string",
+            "nullable": true
+          },
+          "cambioEstatus": {
+            "type": "string",
+            "nullable": true
+          },
+          "comentario": {
+            "type": "string",
+            "nullable": true
+          },
+          "usuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "imgReferencia1": {
+            "type": "string",
+            "nullable": true
+          },
+          "fechaAcambio": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "idInspeccion": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ValidacionTraficoRequestDTO": {
+        "type": "object",
+        "properties": {
+          "idMovimiento": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "incidenteConocido": {
+            "type": "boolean"
+          },
+          "comentarioBreve": {
+            "type": "string",
+            "nullable": true
+          },
+          "evidenciaBase64": {
+            "type": "string",
+            "nullable": true
+          },
+          "idPersonalTrafico": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombrePersonalTrafico": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WeatherForecast": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "temperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "temperatureF": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Acceso"
+    },
+    {
+      "name": "Catalogos"
+    },
+    {
+      "name": "Dashboard"
+    },
+    {
+      "name": "FallasUnidades"
+    },
+    {
+      "name": "InspeccionPerimetral"
+    },
+    {
+      "name": "Mantenimiento"
+    },
+    {
+      "name": "MovimientoMantenimiento"
+    },
+    {
+      "name": "MovimientoTrafico"
+    },
+    {
+      "name": "OpcionesMtto"
+    },
+    {
+      "name": "Prueba"
+    },
+    {
+      "name": "Trafico"
+    },
+    {
+      "name": "Unidades"
+    },
+    {
+      "name": "WeatherForecast"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+[
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.AccesoController",
+    "Method": "Login",
+    "RelativePath": "api/Acceso/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ATM_WebApi_Intranet.DTOs.LoginRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.CatalogosController",
+    "Method": "GetOpcionesFallas",
+    "RelativePath": "api/Catalogos/opciones-fallas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.CatalogosController",
+    "Method": "GetPosicionesFallas",
+    "RelativePath": "api/Catalogos/posiciones-fallas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.DashboardController",
+    "Method": "GetDetallePorTipoUnidad",
+    "RelativePath": "api/Dashboard/detallePorTipoUnidad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "opcion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaInicio",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaFin",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.DashboardController",
+    "Method": "GetFotosPorInspeccion",
+    "RelativePath": "api/Dashboard/fotosPorInspeccion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idInspeccion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.DashboardController",
+    "Method": "GetUnidadesPorFechas",
+    "RelativePath": "api/Dashboard/UnidadesPorFechas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fechaInicio",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fechaFin",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.FallasUnidadesController",
+    "Method": "GetCatalogosFallas",
+    "RelativePath": "api/FallasUnidades/CatalogosFallas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.FallasUnidadesController",
+    "Method": "GuardarIngreso",
+    "RelativePath": "api/FallasUnidades/GuardarIngreso",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ATM_WebApi_Intranet.DTOs.GuardarIngresoRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.InspeccionPerimetralController",
+    "Method": "InsertarInspeccion",
+    "RelativePath": "api/InspeccionPerimetral/InsertarInspeccion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nuevaInspeccion",
+        "Type": "ATM_WebApi_Intranet.DTOs.InspeccionRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.InspeccionPerimetralController",
+    "Method": "ValidarInspeccionPendienteFallasReporte",
+    "RelativePath": "api/InspeccionPerimetral/ValidarInspeccionPendienteFallasReporte/{unidad}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "unidad",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MantenimientoController",
+    "Method": "ActualizarRegistro",
+    "RelativePath": "api/Mantenimiento/ActualizarRegistro",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ATM_WebApi_Intranet.DTOs.ActualizarRegistroDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MantenimientoController",
+    "Method": "GetRegistro",
+    "RelativePath": "api/Mantenimiento/GetRegistro/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MantenimientoController",
+    "Method": "InsertarRegistroActualizacion",
+    "RelativePath": "api/Mantenimiento/InsertarRegistroActualizacion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "registroDto",
+        "Type": "ATM_WebApi_Intranet.DTOs.RegistroCreateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MantenimientoController",
+    "Method": "GetMovimientosHistoricosPorUnidad",
+    "RelativePath": "api/Mantenimiento/MovimientosHistoricosPorUnidad/{unidad}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "unidad",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "pagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "tamanio",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MovimientoMantenimientoController",
+    "Method": "GetDetalleMovimiento",
+    "RelativePath": "api/MovimientoMantenimiento/Detalle/{idMovimiento}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idMovimiento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MovimientoMantenimientoController",
+    "Method": "GetHistorialMantenimiento",
+    "RelativePath": "api/MovimientoMantenimiento/Historial/{idMovimiento}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idMovimiento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MovimientoMantenimientoController",
+    "Method": "GetOpcionesMantenimiento",
+    "RelativePath": "api/MovimientoMantenimiento/Opciones",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MovimientoMantenimientoController",
+    "Method": "ProcesarMantenimiento",
+    "RelativePath": "api/MovimientoMantenimiento/Procesar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ATM_WebApi_Intranet.DTOs.MantenimientoRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MovimientoTraficoController",
+    "Method": "GetDetalleMovimiento",
+    "RelativePath": "api/MovimientoTrafico/Detalle/{idMovimiento}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idMovimiento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MovimientoTraficoController",
+    "Method": "GetHistorialValidacion",
+    "RelativePath": "api/MovimientoTrafico/Historial/{idMovimiento}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idMovimiento",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.MovimientoTraficoController",
+    "Method": "ValidarMovimiento",
+    "RelativePath": "api/MovimientoTrafico/Validar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ATM_WebApi_Intranet.DTOs.ValidacionTraficoRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.OpcionesMttoController",
+    "Method": "GetOpcionesPrincipales",
+    "RelativePath": "api/OpcionesMtto/principales",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.OpcionesMttoController",
+    "Method": "GetOpcionesSecundarias",
+    "RelativePath": "api/OpcionesMtto/secundarias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.OpcionesMttoController",
+    "Method": "GetOpcionesTerciarias",
+    "RelativePath": "api/OpcionesMtto/terciarias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.PruebaController",
+    "Method": "GetFromBd241",
+    "RelativePath": "api/Prueba/bd241",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.PruebaController",
+    "Method": "GetFromBdLis",
+    "RelativePath": "api/Prueba/bdlis",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.PruebaController",
+    "Method": "GetCombinado",
+    "RelativePath": "api/Prueba/combinado",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.TraficoController",
+    "Method": "GetListadoOperadores",
+    "RelativePath": "api/Trafico/listadoOperadores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.TraficoController",
+    "Method": "GetUltimoViajeUnidad",
+    "RelativePath": "api/Trafico/ultimoViajeUnidad",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idUnidad",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.UnidadesController",
+    "Method": "GetConteoUnidades",
+    "RelativePath": "api/Unidades/conteo-unidades",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.UnidadesController",
+    "Method": "GetUnidades",
+    "RelativePath": "api/Unidades/listado",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "api/WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[ATM_WebApi_Intranet.WeatherForecast, ATM-WebApi-Intranet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

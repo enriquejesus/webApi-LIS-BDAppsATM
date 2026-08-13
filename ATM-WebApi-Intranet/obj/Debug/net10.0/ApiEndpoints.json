@@ -1,0 +1,53 @@
+[
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.PruebaController",
+    "Method": "GetFromBd241",
+    "RelativePath": "api/Prueba/bd241",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.PruebaController",
+    "Method": "GetFromBdLis",
+    "RelativePath": "api/Prueba/bdlis",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.PruebaController",
+    "Method": "GetCombinado",
+    "RelativePath": "api/Prueba/combinado",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM_WebApi_Intranet.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[ATM_WebApi_Intranet.WeatherForecast, ATM-WebApi-Intranet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

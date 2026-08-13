@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ATM-WebApi-Intranet.BD_241/ATM-WebApi-Intranet.BD_241.csproj" />
+  <Project Path="ATM-WebApi-Intranet.BD_LIS/ATM-WebApi-Intranet.BD_LIS.csproj" />
+  <Project Path="ATM-WebApi-Intranet/ATM-WebApi-Intranet.csproj" />
+</Solution>

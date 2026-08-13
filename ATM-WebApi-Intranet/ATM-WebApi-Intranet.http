@@ -1,0 +1,6 @@
+@ATM_WebApi_Intranet_HostAddress = http://localhost:5129
+
+GET {{ATM_WebApi_Intranet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ATM-HFH59W3\\source\\repos\\ATM-WebApi-Intranet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8A31C7AD-1694-D9FE-87BE-F2F30375AF69}|ATM-WebApi-Intranet\\ATM-WebApi-Intranet.csproj|c:\\users\\atm-hfh59w3\\source\\repos\\atm-webapi-intranet\\atm-webapi-intranet\\controllers\\movimientomantenimientocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A31C7AD-1694-D9FE-87BE-F2F30375AF69}|ATM-WebApi-Intranet\\ATM-WebApi-Intranet.csproj|solutionrelative:atm-webapi-intranet\\controllers\\movimientomantenimientocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A31C7AD-1694-D9FE-87BE-F2F30375AF69}|ATM-WebApi-Intranet\\ATM-WebApi-Intranet.csproj|c:\\users\\atm-hfh59w3\\source\\repos\\atm-webapi-intranet\\atm-webapi-intranet\\controllers\\movimientotraficocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A31C7AD-1694-D9FE-87BE-F2F30375AF69}|ATM-WebApi-Intranet\\ATM-WebApi-Intranet.csproj|solutionrelative:atm-webapi-intranet\\controllers\\movimientotraficocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 165,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MovimientoMantenimientoController.cs",
+              "DocumentMoniker": "C:\\Users\\ATM-HFH59W3\\source\\repos\\ATM-WebApi-Intranet\\ATM-WebApi-Intranet\\Controllers\\MovimientoMantenimientoController.cs",
+              "RelativeDocumentMoniker": "ATM-WebApi-Intranet\\Controllers\\MovimientoMantenimientoController.cs",
+              "ToolTip": "C:\\Users\\ATM-HFH59W3\\source\\repos\\ATM-WebApi-Intranet\\ATM-WebApi-Intranet\\Controllers\\MovimientoMantenimientoController.cs",
+              "RelativeToolTip": "ATM-WebApi-Intranet\\Controllers\\MovimientoMantenimientoController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAqwDsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T20:06:45.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 183,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MovimientoTraficoController.cs",
+              "DocumentMoniker": "C:\\Users\\ATM-HFH59W3\\source\\repos\\ATM-WebApi-Intranet\\ATM-WebApi-Intranet\\Controllers\\MovimientoTraficoController.cs",
+              "RelativeDocumentMoniker": "ATM-WebApi-Intranet\\Controllers\\MovimientoTraficoController.cs",
+              "ToolTip": "C:\\Users\\ATM-HFH59W3\\source\\repos\\ATM-WebApi-Intranet\\ATM-WebApi-Intranet\\Controllers\\MovimientoTraficoController.cs",
+              "RelativeToolTip": "ATM-WebApi-Intranet\\Controllers\\MovimientoTraficoController.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAswL0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T20:50:55.149Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

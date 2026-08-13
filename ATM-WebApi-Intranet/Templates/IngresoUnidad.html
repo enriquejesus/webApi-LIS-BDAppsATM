@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        .header {
+            background-color: #1A5F7A;
+            color: white;
+            padding: 15px;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .footer {
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 0 0 10px 10px;
+            font-size: 12px;
+            color: #888;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+            .table td {
+                padding: 8px;
+                border-bottom: 1px solid #ddd;
+            }
+
+        .button {
+            background-color: #1A5F7A;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2 style="margin: 0;">🚛 Nuevo Ingreso Registrado</h2>
+        </div>
+        <div class="content">
+            <p><strong>Hola equipo de Operaciones y Tráfico,</strong></p>
+            <p>Se ha registrado un nuevo ingreso de unidad en el sistema.</p>
+
+            <table class="table">
+                <tr>
+                    <td><strong>📋 Folio:</strong></td>
+                    <td><strong>#{{folio}}</strong> <span class="badge">{{estatus}}</span></td>
+                </tr>
+                <tr>
+                    <td><strong>📅 Fecha:</strong></td>
+                    <td>{{fecha}}</td>
+                </tr>
+                <tr>
+                    <td><strong>👤 Registrado por:</strong></td>
+                    <td>{{usuario}}</td>
+                </tr>
+                <tr>
+                    <td><strong>🚛 Unidades:</strong></td>
+                    <td>{{unidades}}</td>
+                </tr>
+                <tr>
+                    <td><strong>⚠️ Fallas reportadas:</strong></td>
+                    <td>{{fallas}}</td>
+                </tr>
+            </table>
+
+            <p style="margin-top: 20px;">
+                <a href="{{baseUrl}}/movimiento/{{folio}}" class="button">
+                    🔍 Ver detalles del movimiento
+                </a>
+            </p>
+
+            <hr style="margin: 20px 0; border: none; border-top: 1px solid #eee;" />
+
+            <p style="font-size: 13px; color: #666;">
+                <strong>⚠️ Nota:</strong> Este movimiento requiere validación por el departamento de Tráfico.
+            </p>
+        </div>
+        <div class="footer">
+            <p>Este es un correo automático enviado desde el Sistema ATM. Por favor no responder a este mensaje.</p>
+            <p>ATM - Sistema de Gestión de Flota v1.0</p>
+        </div>
+    </div>
+</body>
+</html>

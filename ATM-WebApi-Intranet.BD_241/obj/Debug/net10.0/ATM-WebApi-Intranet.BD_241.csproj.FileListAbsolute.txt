@@ -1,0 +1,14 @@
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\bin\Debug\net10.0\ATM-WebApi-Intranet.BD_241.deps.json
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\bin\Debug\net10.0\ATM-WebApi-Intranet.BD_241.runtimeconfig.json
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\bin\Debug\net10.0\ATM-WebApi-Intranet.BD_241.dll
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\bin\Debug\net10.0\ATM-WebApi-Intranet.BD_241.pdb
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_241.csproj.AssemblyReference.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_241.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_241.AssemblyInfoInputs.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_241.AssemblyInfo.cs
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_241.csproj.CoreCompileInputs.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_241.dll
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\refint\ATM-WebApi-Intranet.BD_241.dll
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_241.pdb
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_241.genruntimeconfig.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_241\obj\Debug\net10.0\ref\ATM-WebApi-Intranet.BD_241.dll
