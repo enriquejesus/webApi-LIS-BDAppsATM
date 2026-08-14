@@ -63,6 +63,7 @@ public partial class Bd241Contex : DbContext
     public virtual DbSet<MovimientoAbono> MovimientoAbonos { get; set; }
     public virtual DbSet<SaldoGeneral> SaldoGenerals { get; set; }
     public virtual DbSet<SaldoMovimientoDetalle> SaldoMovimientoDetalles { get; set; }
+    public virtual DbSet<ListadoOpcionesCargo> ListadoOpcionesCargo { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -501,6 +502,26 @@ public partial class Bd241Contex : DbContext
                   .WithMany()
                   .HasForeignKey(d => d.IdMovimiento)
                   .OnDelete(DeleteBehavior.Restrict);
+        });
+
+        modelBuilder.Entity<ListadoOpcionesCargo>(entity =>
+        {
+            entity.HasKey(e => e.Id);
+            entity.Property(e => e.DescripcionOpcion)
+                .IsRequired()
+                .HasMaxLength(255)
+                .HasColumnName("descripcion_opcion");
+
+            entity.Property(e => e.FechaCreacion)
+                .HasColumnName("fecha_creacion")
+                .HasDefaultValueSql("GETDATE()");
+
+            entity.Property(e => e.FechaActualizacion)
+                .HasColumnName("fecha_actualizacion");
+
+            entity.Property(e => e.Activo)
+                .HasColumnName("activo")
+                .HasDefaultValue(true);
         });
 
         OnModelCreatingPartial(modelBuilder);

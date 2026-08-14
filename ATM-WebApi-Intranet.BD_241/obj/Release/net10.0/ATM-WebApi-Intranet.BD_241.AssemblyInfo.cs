@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ATM-WebApi-Intranet.BD_241")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3cc8c6fa496090712382cb29ad3126807edc5c26")]
 [assembly: System.Reflection.AssemblyProductAttribute("ATM-WebApi-Intranet.BD_241")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ATM-WebApi-Intranet.BD_241")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

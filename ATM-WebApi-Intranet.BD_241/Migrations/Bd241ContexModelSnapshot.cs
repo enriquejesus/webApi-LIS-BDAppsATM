@@ -241,7 +241,7 @@ namespace ATM_WebApi_Intranet.BD_241.Migrations
 
                     b.HasIndex(new[] { "IdMovimiento" }, "IX_InspeccionDetalleFallas_IdMovimiento");
 
-                    b.ToTable("InspeccionDetalleFalla", null, t =>
+                    b.ToTable("InspeccionDetalleFallas", null, t =>
                         {
                             t.ExcludeFromMigrations();
                         });
@@ -270,7 +270,7 @@ namespace ATM_WebApi_Intranet.BD_241.Migrations
 
                     b.HasIndex(new[] { "IdInspeccion" }, "IX_InspeccionDetallesFallas_IdInspeccion");
 
-                    b.ToTable("InspeccionDetallesFalla", null, t =>
+                    b.ToTable("InspeccionDetallesFallas", null, t =>
                         {
                             t.ExcludeFromMigrations();
                         });
@@ -326,6 +326,41 @@ namespace ATM_WebApi_Intranet.BD_241.Migrations
                         {
                             t.ExcludeFromMigrations();
                         });
+                });
+
+            modelBuilder.Entity("ATM_WebApi_Intranet.BD_241.Models.ListadoOpcionesCargo", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<bool>("Activo")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bit")
+                        .HasDefaultValue(true)
+                        .HasColumnName("activo");
+
+                    b.Property<string>("DescripcionOpcion")
+                        .IsRequired()
+                        .HasMaxLength(255)
+                        .HasColumnType("nvarchar(255)")
+                        .HasColumnName("descripcion_opcion");
+
+                    b.Property<DateTime?>("FechaActualizacion")
+                        .HasColumnType("datetime2")
+                        .HasColumnName("fecha_actualizacion");
+
+                    b.Property<DateTime?>("FechaCreacion")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("datetime2")
+                        .HasColumnName("fecha_creacion")
+                        .HasDefaultValueSql("GETDATE()");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("ListadoOpcionesCargo");
                 });
 
             modelBuilder.Entity("ATM_WebApi_Intranet.BD_241.Models.MovimientoAbono", b =>
@@ -894,7 +929,7 @@ namespace ATM_WebApi_Intranet.BD_241.Migrations
 
                     b.HasIndex(new[] { "IdMovimiento" }, "IX_MovimientosPatioDetalleEquipos_IdMovimiento");
 
-                    b.ToTable("MovimientosPatioDetalleEquipo", null, t =>
+                    b.ToTable("MovimientosPatioDetalleEquipos", null, t =>
                         {
                             t.ExcludeFromMigrations();
                         });

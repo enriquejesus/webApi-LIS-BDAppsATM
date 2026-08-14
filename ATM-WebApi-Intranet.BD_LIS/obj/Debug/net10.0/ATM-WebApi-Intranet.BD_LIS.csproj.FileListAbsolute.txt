@@ -7,6 +7,7 @@ C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS
 C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_LIS.AssemblyInfoInputs.cache
 C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_LIS.AssemblyInfo.cs
 C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_LIS.csproj.CoreCompileInputs.cache
+C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_LIS.sourcelink.json
 C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_LIS.dll
 C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Debug\net10.0\refint\ATM-WebApi-Intranet.BD_LIS.dll
 C:\Users\ATM-HFH59W3\source\repos\ATM-WebApi-Intranet\ATM-WebApi-Intranet.BD_LIS\obj\Debug\net10.0\ATM-WebApi-Intranet.BD_LIS.pdb
